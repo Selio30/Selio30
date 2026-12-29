@@ -8,6 +8,9 @@ At work I look after IT infrastructure and security. At home I run a self-hosted
 
 ## 🚀 Projects
 
+**[Hondana](https://github.com/Selio30/Hondana)** · `Android` `Kotlin` `Jetpack Compose`<br>
+A manga and light novel reader for self-hosted Kavita and Suwayomi libraries. It works offline, reads novels aloud and keeps MyAnimeList and AniList up to date. The [server side](https://github.com/Selio30/hondana-servidor) runs on Docker.
+
 **[Homelab & Docker deployments](https://github.com/Selio30/imagenesDocker)** · `Docker Compose` `Makefile`<br>
 Eight self-hosted stacks, each with its own documentation: Authentik (SSO), GLPI (help desk), Pi-hole and Blocky (DNS filtering), DuckDNS, Portainer, NocoDB and Immich (photo library).
 
@@ -23,7 +26,7 @@ My final project in Cross-Platform Application Development: a stock control app 
 | :--- | :--- |
 | **Infrastructure** | Proxmox, Docker, Ubuntu, Nginx, Synology, Oracle Cloud |
 | **Security & networking** | Fortinet, Active Directory, Pi-hole |
-| **Programming** | Java, Python, C, C#, Laravel, Shell |
+| **Programming** | Kotlin, Java, Python, C, C#, Laravel, Shell |
 | **Databases** | MySQL, MongoDB |
 
 ## 📊 Activity
